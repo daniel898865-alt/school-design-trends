@@ -29,7 +29,8 @@
 - 내 PR(공동 저장소, 모두 병합 확인): #6, #14, #35, #36. 제출 예시는 두 개:
   - https://github.com/yunzecho-eng/school-design-trends/pull/35
   - https://github.com/yunzecho-eng/school-design-trends/pull/36
-- 팀원 PR 실행·검산·리뷰 증빙, 충돌 해결 PR, 다른 팀 fork PR: **확인된 기록 없음(미확인/미완료)**. 병합은 리뷰와 같은 뜻이 아닙니다. 다른 팀 이슈 후보 1건(https://github.com/parkjui92/paper-proofread/issues/7)은 수업의 '다른 팀' 요건에 해당하는지 직접 판단하세요.
+- 다른 팀 기여(이슈): https://github.com/parkjui92/paper-proofread/issues/7 — 사용자에게 낯선 "청크" 용어를 쉬운 말로 바꾸자고 제안했고, 저장소 주인이 v1.2.0에 반영했다고 답변한 뒤 닫았습니다.
+- 팀원 PR 실행·검산·리뷰 증빙, 충돌 해결 PR, 다른 팀 fork PR: **확인된 기록 없음(미확인/미완료)**. 병합은 리뷰와 같은 뜻이 아닙니다. 위 다른 팀 기여는 이슈이며 fork PR이 아닙니다.
 - 성찰 문장은 가이드 초안을 본인 경험에 맞게 고쳐 쓰세요. 직접 하지 않은 확인(팀원 PR 리뷰, 원문 검수)을 했다고 쓰지 마세요.
 
 ## 제출 전 체크리스트
